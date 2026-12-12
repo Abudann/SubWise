@@ -116,7 +116,9 @@ flutter build apk --release --split-per-abi
 
 SubWise is completely free, open-source, and ad-free. If it helps you save money or stay on top of your bills, you can support future development — or reach out if you're looking for a developer to build a **mobile app (Flutter)** or **website**:
 
-- **Support & Freelance Hub:** [lynk.id/abudan](https://lynk.id/abudan)
+- **Support Globally (Ko-fi / PayPal & Cards):** [ko-fi.com/abudan](https://ko-fi.com/abudan)
+- **Support in Indonesia (QRIS / E-Wallet) & Freelance Hub:** [lynk.id/abudan](https://lynk.id/abudan)
+- **Portfolio:** [abudan.my.id](https://www.abudan.my.id)
 
 ---
 
