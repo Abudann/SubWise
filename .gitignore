@@ -1,0 +1,46 @@
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*credentials*
+*secret*
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+*.g.dart
+*.freezed.dart
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android
+*.jks
+*.keystore
+local.properties
+key.properties
+/android/.gradle/
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+
+# Coverage & Test
+coverage/
+*.lcov
+
+# Generated
+*.mocks.dart
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Internal planning docs & social exports (NEVER push to public remote)
+docs/
+assets/social/

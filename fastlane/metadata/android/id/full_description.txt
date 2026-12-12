@@ -1,0 +1,10 @@
+SubWise membantu kamu mencatat, mengonversi, dan memantau semua langganan serta tagihan berulang di satu tempat yang tenang — 100% offline-first, tanpa iklan, tanpa pelacak, dan tanpa akses rekening bank.
+
+Fitur Utama:
+- Ringkasan Pengeluaran Bulanan & Tahunan — Pantau total langganan aktif lengkap dengan grafik donut kategori interaktif dan progres siklus bulan.
+- 4 Alat Cepat — Kalender Jadwal Tagihan, Simulasi Hemat (lihat potensi hemat jika menjeda layanan), Pengaturan Pengingat, dan Ekspor CSV (Simpan ke Download/SubWise, Bagikan, atau Salin).
+- Multi-Mata Uang Otomatis — Catat langganan dalam IDR, USD, EUR, SGD, GBP, JPY, AUD, atau MYR dengan konversi kurs ECB otomatis dan cache offline.
+- Pengingat Jatuh Tempo Lokal — Notifikasi terjadwal di perangkat (Hari H hingga H-7) sebelum tanggal perpanjangan.
+- Kategori Kustom & Ikon Lokal — Buat kategori sendiri dan unggah gambar ikon lokal melalui pemilih foto sistem.
+- Dwibahasa (English & Bahasa Indonesia) — Pilih bahasa langsung sejak awal atau ganti kapan saja di Pengaturan.
+- 100% Privasi Lokal — Seluruh data disimpan di SQLite perangkatmu tanpa akun, tanpa server cloud, dan tanpa Google Play Services.

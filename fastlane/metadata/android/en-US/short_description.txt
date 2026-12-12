@@ -1,0 +1,1 @@
+Offline-first subscription tracker with multi-currency & local bill reminders.

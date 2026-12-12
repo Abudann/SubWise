@@ -1,0 +1,10 @@
+SubWise helps you keep track of every recurring subscription and bill in one calm, private place — 100% offline-first, with zero ads, zero tracking, and no bank login required.
+
+Key Features:
+- Clear Monthly & Yearly Spend Overview — See your total recurring burn at a glance with an interactive category donut chart and month cycle progress.
+- 4 Quick Utility Tools — Monthly Billing Schedule calendar, Savings Simulator (see how much you'd save by pausing services), Bill Reminders overview, and one-tap CSV Export.
+- Automatic Multi-Currency Conversion — Track subscriptions in USD, EUR, GBP, SGD, IDR, JPY, AUD, or MYR with automatic ECB exchange rates via Frankfurter API v2 and offline caching.
+- Local Bill Reminders — Get notified on-device ahead of renewal dates (same day, or 1–7 days before) so you always have time to review or cancel.
+- Custom Categories & Icons — Organize bills with built-in or custom categories and upload local icons using the system photo picker.
+- Bilingual (English & Bahasa Indonesia) — Switch languages right from onboarding or anytime in Settings.
+- Built for Privacy — All data stays locally in SQLite on your device. No account, no analytics, no proprietary Play Services or SMS permissions.

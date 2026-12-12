@@ -1,0 +1,651 @@
+{
+  "@@locale": "en",
+  "appName": "SubWise",
+  "appTagline": "Know where your money goes, every month.",
+  "splashTagline": "Private Subscription Ledger",
+
+  "navHome": "Home",
+  "navSubscriptions": "Subscriptions",
+  "navCategories": "Categories",
+  "navSettings": "Settings",
+
+  "onboardingSkip": "Skip",
+  "onboardingNext": "Continue",
+  "onboardingStart": "Get Started",
+  "onboardingLanguageLabel": "LANGUAGE · BAHASA",
+  "onboardingCurrencyLabel": "PRIMARY CURRENCY",
+  "onboardingSlide1Title": "Your private subscription ledger",
+  "onboardingSlide1Body": "Keep every recurring bill in one calm place — 100% offline, zero ads, and no bank login required.",
+  "onboardingSlide2Title": "Clear, calm breakdown",
+  "onboardingSlide2Body": "See where your money goes by category with gentle progress waves and zero clutter.",
+  "onboardingSlide3Title": "Reminders before you're charged",
+  "onboardingSlide3Body": "Get local alerts ahead of renewal dates and pick your primary currency to get started.",
+  "onboardingLedgerHeader": "Local Ledger",
+  "onboardingLedgerSubheader": "No account, no tracking",
+  "onboardingLedgerBadge": "OFFLINE",
+  "onboardingLedgerFooter": "All your records stay safely on this device",
+  "onboardingSampleSpotifyMeta": "Monthly · Streaming",
+  "onboardingSampleNetflixMeta": "Monthly · Streaming",
+  "onboardingSampleGithubMeta": "Monthly · Productivity",
+  "onboardingSampleSpotifyAmount": "$16.99",
+  "onboardingSampleNetflixAmount": "$15.49",
+  "onboardingSampleGithubAmount": "$4.00",
+  "onboardingBreakdownTitle": "Category Breakdown",
+  "onboardingBreakdownPeriod": "Monthly",
+  "onboardingBreakdownStreamingSub": "3 services · 46% of total",
+  "onboardingBreakdownStreamingAmount": "$36.48",
+  "onboardingBreakdownProductivitySub": "2 services · 34% of total",
+  "onboardingBreakdownProductivityAmount": "$26.99",
+  "onboardingBreakdownTotalLabel": "Total Monthly Spend",
+  "onboardingBreakdownTotalAmount": "$79.47",
+  "onboardingReminderHeader": "Local Reminders Ready",
+  "onboardingReminderSubheader": "Alerts before auto-renewal",
+  "onboardingSampleDue1Sub": "Streaming · Nov 25",
+  "onboardingSampleDue1Amount": "$15.49",
+  "onboardingSampleDue2Sub": "Productivity · Nov 27",
+  "onboardingSampleDue2Amount": "$22.99",
+
+  "themeLightTooltip": "Light Mode",
+  "themeDarkTooltip": "Dark Mode",
+
+  "dashboardQuickSchedule": "Schedule",
+  "dashboardQuickScheduleSemantic": "Monthly Billing Schedule",
+  "dashboardQuickSavings": "Savings",
+  "dashboardQuickSavingsSemantic": "Subscription Savings Simulator",
+  "dashboardQuickReminders": "Reminders",
+  "dashboardQuickRemindersSemantic": "Manage Bill Reminders",
+  "dashboardQuickExport": "Export",
+  "dashboardQuickExportSemantic": "Export CSV Data",
+  "dashboardEmptyTitle": "Your ledger is empty",
+  "dashboardEmptyBody": "Add recurring bills like streaming, cloud tools, or utilities to keep your monthly total and renewal dates in one calm place.",
+  "dashboardErrorTitle": "Couldn't load summary",
+  "dashboardErrorBody": "Something went wrong while reading local data. Please try again.",
+  "tryAgain": "Try Again",
+
+  "heroMonthlyTitle": "This Month's Spend",
+  "heroYearlyTitle": "Yearly Estimate",
+  "heroActiveSubscriptions": "{count, plural, =1{1 active subscription} other{{count} active subscriptions}}",
+  "@heroActiveSubscriptions": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "heroAvgPerMonth": "Avg {amount}/mo",
+  "@heroAvgPerMonth": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "heroEstPerYear": "Est. {amount}/yr",
+  "@heroEstPerYear": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "heroCycleDay": "Day {day}/{total}",
+  "@heroCycleDay": {
+    "placeholders": {
+      "day": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "heroCycleSemantic": "Current month cycle progress {cycleLabel}",
+  "@heroCycleSemantic": {
+    "placeholders": {
+      "cycleLabel": { "type": "String" }
+    }
+  },
+  "heroPartialRatesUnavailable": "Some rates unavailable",
+  "heroOfflineRates": "Offline rates",
+  "heroNextBill": "Next: {name} · {relative}",
+  "@heroNextBill": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "relative": { "type": "String" }
+    }
+  },
+  "heroNoUpcoming": "No upcoming bills scheduled",
+  "heroToggleMonth": "Mo",
+  "heroToggleYear": "Yr",
+  "heroToggleMonthSemantic": "Show monthly spend",
+  "heroToggleYearSemantic": "Show yearly estimate",
+
+  "upcomingBillsTitle": "Coming Up",
+  "seeAll": "See all",
+  "upcomingBillsEmpty": "No upcoming bills scheduled yet.",
+
+  "categoryAllocationTitle": "Category Breakdown",
+  "manage": "Manage",
+  "donutTapToReset": "Tap again to view overall total",
+  "donutTapToFocus": "Tap a slice or category to focus",
+  "donutCategoryCount": "{count, plural, =1{1 category} other{{count} categories}}",
+  "@donutCategoryCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "donutServiceCount": "{count, plural, =1{1 service} other{{count} services}}",
+  "@donutServiceCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "categoryFallbackLabel": "Category",
+
+  "calendarTitle": "Billing Schedule",
+  "calendarPrevMonth": "Previous month",
+  "calendarNextMonth": "Next month",
+  "calendarWeekdayMon": "Mon",
+  "calendarWeekdayTue": "Tue",
+  "calendarWeekdayWed": "Wed",
+  "calendarWeekdayThu": "Thu",
+  "calendarWeekdayFri": "Fri",
+  "calendarWeekdaySat": "Sat",
+  "calendarWeekdaySun": "Sun",
+  "calendarDaySemanticBills": "Day {day}, {count, plural, =1{1 bill} other{{count} bills}}",
+  "@calendarDaySemanticBills": {
+    "placeholders": {
+      "day": { "type": "int" },
+      "count": { "type": "int" }
+    }
+  },
+  "calendarDaySemantic": "Day {day}",
+  "@calendarDaySemantic": {
+    "placeholders": {
+      "day": { "type": "int" }
+    }
+  },
+  "calendarSelectedDate": "{shortMonth} {day}",
+  "@calendarSelectedDate": {
+    "placeholders": {
+      "day": { "type": "int" },
+      "shortMonth": { "type": "String" }
+    }
+  },
+  "calendarMonthTotal": "Total {monthLabel}",
+  "@calendarMonthTotal": {
+    "placeholders": {
+      "monthLabel": { "type": "String" }
+    }
+  },
+  "calendarAll": "All",
+  "calendarBillCount": "{count, plural, =1{1 bill} other{{count} bills}}",
+  "@calendarBillCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "calendarEmptyDay": "No bills due on {shortMonth} {day}.",
+  "@calendarEmptyDay": {
+    "placeholders": {
+      "day": { "type": "int" },
+      "shortMonth": { "type": "String" }
+    }
+  },
+  "calendarEmptyMonth": "No active bills this month.",
+
+  "savingsTitle": "Savings Simulator",
+  "savingsSubtitle": "Select services you're considering pausing to see your monthly and yearly savings.",
+  "savingsPotentialMonthly": "Potential Savings / Mo",
+  "savingsPercentSaved": "{percent}% saved",
+  "@savingsPercentSaved": {
+    "placeholders": {
+      "percent": { "type": "int" }
+    }
+  },
+  "savingsYearlyAndSelected": "Equals {amount}/yr · {count} selected",
+  "@savingsYearlyAndSelected": {
+    "placeholders": {
+      "amount": { "type": "String" },
+      "count": { "type": "int" }
+    }
+  },
+  "savingsEmpty": "No active subscriptions to simulate yet.",
+  "savingsReset": "Reset",
+  "savingsSelectPrompt": "Select to Simulate",
+  "savingsPauseAction": "{count, plural, =1{Pause 1 Subscription} other{Pause {count} Subscriptions}}",
+  "@savingsPauseAction": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "savingsPausedSnackBar": "{count, plural, =1{1 subscription paused} other{{count} subscriptions paused}} · Saving {amount}/mo",
+  "@savingsPausedSnackBar": {
+    "placeholders": {
+      "count": { "type": "int" },
+      "amount": { "type": "String" }
+    }
+  },
+  "perMonthShort": "/mo",
+
+  "remindersTitle": "Bill Reminders",
+  "remindersActiveSummary": "{enabled} of {total} active subscriptions have reminders",
+  "@remindersActiveSummary": {
+    "placeholders": {
+      "enabled": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "remindersDefaultLabel": "Default for New Subscriptions",
+  "remindersStatusSection": "Active Reminders",
+  "remindersEmpty": "No active subscriptions yet.",
+  "remindersDueMeta": "{lead} · Due {date}",
+  "@remindersDueMeta": {
+    "placeholders": {
+      "lead": { "type": "String" },
+      "date": { "type": "String" }
+    }
+  },
+  "remindersOff": "Reminders off",
+
+  "exportTitle": "Export Data (CSV)",
+  "exportSubtitle": "{count, plural, =1{1 subscription} other{{count} subscriptions}} · {fileName}",
+  "@exportSubtitle": {
+    "placeholders": {
+      "count": { "type": "int" },
+      "fileName": { "type": "String" }
+    }
+  },
+  "exportEmpty": "No subscription data to export yet.",
+  "exportShareTitle": "Share CSV File",
+  "exportShareSubtitle": "Send via WhatsApp, Gmail, Drive, or any app",
+  "exportSaveTitle": "Save to Device",
+  "exportSaveSubtitle": "Save to Download/SubWise or choose a folder",
+  "exportCopyTitle": "Copy CSV Text",
+  "exportCopySubtitle": "Copy to clipboard to paste into Excel or Sheets",
+  "exportSavedSnackBar": "CSV saved to {path}",
+  "@exportSavedSnackBar": {
+    "placeholders": {
+      "path": { "type": "String" }
+    }
+  },
+  "exportShareError": "Couldn't share CSV file. Try Save or Copy instead.",
+  "exportSaveError": "Couldn't save CSV file to device.",
+  "exportCopiedSnackBar": "Copied CSV ({count, plural, =1{1 subscription} other{{count} subscriptions}}) to clipboard.",
+  "@exportCopiedSnackBar": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+
+  "mySubscriptions": "My Subscriptions",
+  "addSubscription": "Add Subscription",
+  "editSubscription": "Edit Subscription",
+  "searchHint": "Search subscriptions...",
+  "clearSearchTooltip": "Clear search",
+  "cancel": "Cancel",
+  "searchTooltip": "Search",
+  "sortTooltip": "Sort",
+  "filterAll": "All ({count})",
+  "@filterAll": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "inactiveSectionHeader": "PAUSED",
+  "inactiveBadge": "Paused",
+  "emptyTitle": "No subscriptions yet.",
+  "emptySubtitle": "Track your streaming, utilities, or work tools to see your monthly spend here.",
+  "notFoundTitle": "Nothing found",
+  "notFoundSubtitle": "Try a different keyword or filter.",
+  "resetSearch": "Reset Search",
+
+  "sortTitle": "Sort Subscriptions",
+  "sortNearestDueTitle": "Next due date",
+  "sortNearestDueSubtitle": "Show bills coming up soonest",
+  "sortHighestPriceTitle": "Highest price",
+  "sortHighestPriceSubtitle": "From largest to smallest amount",
+  "sortLowestPriceTitle": "Lowest price",
+  "sortLowestPriceSubtitle": "From smallest to largest amount",
+  "sortNameAzTitle": "Name A–Z",
+  "sortNameAzSubtitle": "Sort services alphabetically",
+
+  "quickAddHeader": "QUICK-ADD PRESETS",
+  "serviceName": "Service Name",
+  "serviceNameHint": "e.g. Netflix, Spotify, ChatGPT",
+  "priceAndCurrency": "Price & Currency",
+  "billingCycle": "Billing Cycle",
+  "cycleWeekly": "Weekly",
+  "cycleMonthly": "Monthly",
+  "cycleYearly": "Yearly",
+  "cycleUnitWeekly": "/ week",
+  "cycleUnitMonthly": "/ month",
+  "cycleUnitYearly": "/ year",
+  "startDate": "Start Date",
+  "pickStartDateHelp": "Select Start Date",
+  "selectAction": "Select",
+  "nextDuePreview": "Next due: {date}",
+  "@nextDuePreview": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "categoryLabel": "Category",
+  "newCategoryAction": "New Category",
+  "selectCategoryHint": "Select category",
+  "categoryRequiredError": "Please choose a category",
+  "enableReminder": "Enable Reminder",
+  "remindBeforeLabel": "Remind me before due date:",
+  "notesLabel": "Notes",
+  "notesHint": "Optional notes (e.g. plan tier or account email)",
+  "monthlyEquivalentColon": "Monthly equivalent:",
+  "saveSubscription": "Save Subscription",
+  "saveChanges": "Save Changes",
+  "requiredField": "This field is required",
+  "invalidPrice": "Enter a valid positive amount",
+  "savedSuccess": "Saved!",
+  "deletedSuccess": "Deleted.",
+
+  "subscriptionNotFound": "Subscription not found.",
+  "goBack": "Go Back",
+  "uncategorized": "Uncategorized",
+  "statusActiveTitle": "Status: Active",
+  "statusPausedTitle": "Status: Paused",
+  "statusActiveSubtitle": "Included in monthly total & reminders",
+  "statusPausedSubtitle": "Excluded from monthly total",
+  "monthlyEquivalent": "Monthly Equivalent",
+  "yearlyEquivalent": "Yearly Equivalent",
+  "billingDate": "Next Billing Date",
+  "reminderLabel": "Reminder",
+  "reminderActiveSameDay": "On (Same day)",
+  "reminderActiveDaysBefore": "On ({days, plural, =1{1 day before} other{{days} days before}})",
+  "@reminderActiveDaysBefore": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "reminderOff": "Off",
+  "deleteSubscription": "Delete Subscription",
+  "deleteTitle": "Delete Subscription?",
+  "deleteConfirmMessage": "\"{name}\" will be removed from your list. This can't be undone.",
+  "@deleteConfirmMessage": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "deleteAction": "Delete",
+  "toggleStatusError": "Couldn't update status: {message}",
+  "@toggleStatusError": {
+    "placeholders": {
+      "message": { "type": "String" }
+    }
+  },
+  "subscriptionActivated": "Subscription resumed.",
+  "subscriptionPaused": "Subscription paused.",
+  "deleteError": "Couldn't delete: {message}",
+  "@deleteError": {
+    "placeholders": {
+      "message": { "type": "String" }
+    }
+  },
+
+  "urgencyOverdue": "Overdue",
+  "urgencyToday": "Today",
+  "urgencyTomorrow": "Tomorrow",
+  "urgencyInDays": "In {days} days",
+  "@urgencyInDays": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "relativeToday": "Today",
+  "relativeTomorrow": "Tomorrow",
+  "relativeYesterday": "Yesterday",
+  "relativeInDays": "in {days} days",
+  "@relativeInDays": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "relativeDaysAgo": "{days} days ago",
+  "@relativeDaysAgo": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "countdownOverdue": "Overdue by {days, plural, =1{1 day} other{{days} days}}",
+  "@countdownOverdue": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "countdownDueToday": "Due today",
+  "countdownDueTomorrow": "Due tomorrow",
+  "countdownInDays": "In {days} days",
+  "@countdownInDays": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+
+  "reminderChipSameDay": "Same day",
+  "reminderChipDaysBefore": "{days}d",
+  "@reminderChipDaysBefore": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "reminderDetailSameDay": "On billing day at 09:00",
+  "reminderDetailDaysBefore": "{days, plural, =1{1 day before due date at 09:00} other{{days} days before due date at 09:00}}",
+  "@reminderDetailDaysBefore": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+
+  "categoriesTitle": "Categories",
+  "addCategoryTooltip": "Add Category",
+  "newButton": "New",
+  "categoriesLoadError": "Couldn't load categories: {error}",
+  "@categoriesLoadError": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "categoryBuiltInBadge": "Built-in",
+  "categoryCustomBadge": "Custom",
+  "categoryCustomIconBadge": "Custom Icon",
+  "editItemTooltip": "Edit {name}",
+  "@editItemTooltip": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "deleteItemTooltip": "Delete {name}",
+  "@deleteItemTooltip": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "deleteCategoryTitle": "Delete Category?",
+  "deleteCategoryBody": "Category \"{name}\" will be deleted. Subscriptions using it will stay safe.",
+  "@deleteCategoryBody": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "categoryDeletedSnackBar": "Deleted \"{name}\".",
+  "@categoryDeletedSnackBar": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "categoryEditorEditTitle": "Edit Category",
+  "categoryEditorCreateTitle": "New Category",
+  "categoryEditorDefaultSubtitle": "Customize the accent color or upload a custom icon.",
+  "categoryEditorCustomSubtitle": "Create your own category with an optional custom icon.",
+  "categoryUploadIcon": "Upload Icon",
+  "categoryChangeIcon": "Change Icon",
+  "categoryRemoveIcon": "Remove Icon",
+  "categoryIconHelperDefault": "Optional. Removing it restores the built-in icon.",
+  "categoryIconHelperCustom": "Optional. Without an icon, the default Other icon is used.",
+  "categoryNameLabel": "Category Name",
+  "categoryNameHint": "e.g. Gym & Fitness",
+  "categoryNameLockedHelper": "Built-in category names can't be renamed.",
+  "categoryNameRequired": "Please enter a category name",
+  "categoryAccentColor": "Accent Color",
+  "categoryPickColorSemantic": "Choose color {hex}",
+  "@categoryPickColorSemantic": {
+    "placeholders": {
+      "hex": { "type": "String" }
+    }
+  },
+  "categoryPickImageError": "Couldn't pick image file. Please try again.",
+  "categorySaveButton": "Save Category",
+
+  "catStreaming": "Streaming",
+  "catProductivity": "Productivity",
+  "catHousehold": "Household",
+  "catHealth": "Health",
+  "catGaming": "Gaming",
+  "catEducation": "Education",
+  "catCloudHosting": "Cloud & Hosting",
+  "catOther": "Other",
+
+  "settingsTitle": "Settings",
+  "settingsSectionGeneral": "GENERAL",
+  "settingsSectionData": "DATA & BACKUP",
+  "settingsSectionPrivacy": "PRIVACY & ABOUT",
+  "settingsLanguageTitle": "Language",
+  "settingsLanguageSubtitle": "Choose your preferred display language",
+  "languageEnglish": "English",
+  "languageIndonesian": "Bahasa Indonesia",
+  "settingsLanguageChanged": "Language switched to English.",
+  "settingsPrimaryCurrency": "Primary Currency",
+  "settingsCurrencySheetTitle": "Choose Primary Currency",
+  "settingsCurrencySheetSubtitle": "All spending summaries will be converted to this currency.",
+  "settingsCurrencyChanged": "Primary currency updated to {code}.",
+  "@settingsCurrencyChanged": {
+    "placeholders": {
+      "code": { "type": "String" }
+    }
+  },
+  "settingsRatesLoading": "Loading reference rates...",
+  "settingsRatesUnavailable": "Offline rates not yet available",
+  "settingsRatesOffline": "Offline mode (last updated {time})",
+  "@settingsRatesOffline": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "settingsRatesUpdated": "Rates updated {time}",
+  "@settingsRatesUpdated": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "settingsRefreshRates": "Refresh Rates",
+  "settingsRatesRefreshed": "Exchange rates updated.",
+  "settingsRatesStale": "You're offline. Using saved exchange rates.",
+  "settingsAppearance": "Appearance",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "settingsDefaultReminder": "Default Reminder",
+  "settingsDefaultReminderSubtitle": "Default alert timing for new subscriptions",
+  "settingsReminderSheetTitle": "Default Reminder",
+  "settingsReminderSheetSubtitle": "Applied automatically whenever you add a new subscription.",
+  "settingsDefaultReminderChanged": "Default reminder set to {label}.",
+  "@settingsDefaultReminderChanged": {
+    "placeholders": {
+      "label": { "type": "String" }
+    }
+  },
+  "settingsManageCategories": "Manage Categories",
+  "settingsManageCategoriesSubtitle": "Add custom categories & upload icons",
+  "settingsNotificationPermission": "Notification Permission",
+  "settingsNotificationChecking": "Checking permission status...",
+  "settingsNotificationActiveSubtitle": "Active — Local reminders scheduled at 09:00",
+  "settingsNotificationDisabledSubtitle": "Not allowed — Tap to enable",
+  "settingsStatusActive": "Active",
+  "settingsStatusSetup": "Enable",
+  "settingsNotificationSynced": "Notifications are active. All reminders synced.",
+  "settingsNotificationEnabled": "Bill reminders enabled.",
+  "settingsNotificationDenied": "Notification permission denied. You can enable it in device settings.",
+  "settingsExportCsvTitle": "Export Data (CSV)",
+  "settingsExportCsvSubtitle": "Save or share your full subscription list",
+  "settingsExportCsvError": "Couldn't export CSV data. Please try again.",
+  "settingsDeleteAllTitle": "Erase All Data",
+  "settingsDeleteAllSubtitle": "Permanently remove all subscriptions, cached rates, and reminders",
+  "settingsDeleteAllDialogTitle": "Erase All Data?",
+  "settingsDeleteAllDialogBody": "This permanently removes all subscriptions, cached exchange rates, and scheduled reminders.",
+  "settingsDeleteAllConfirmPrompt": "Type {keyword} to confirm:",
+  "@settingsDeleteAllConfirmPrompt": {
+    "placeholders": {
+      "keyword": { "type": "String" }
+    }
+  },
+  "settingsDeleteAllKeyword": "DELETE",
+  "settingsDeleteAllConfirmButton": "Erase Permanently",
+  "settingsDeleteAllSuccess": "All subscriptions and cached rates have been erased.",
+  "settingsDeleteAllError": "Couldn't erase data. Please try again.",
+  "settingsLocalPrivacyTitle": "Local Privacy",
+  "settingsLocalPrivacySubtitle": "100% stored locally in SQLite with zero tracking",
+  "settingsRateSourceTitle": "Exchange Rate Source",
+  "settingsRateSourceSubtitle": "European Central Bank via Frankfurter API v2",
+  "settingsSupportTitle": "Support SubWise",
+  "settingsSupportSubtitle": "Buy me a coffee or view creator links on Lynk.id",
+  "settingsSourceCodeTitle": "Open Source (GPL-3.0)",
+  "settingsSourceCodeSubtitle": "View & audit source code on GitHub",
+  "settingsLinkCopied": "Link copied to clipboard: {url}",
+  "@settingsLinkCopied": {
+    "placeholders": {
+      "url": { "type": "String" }
+    }
+  },
+  "settingsAppVersion": "App Version",
+
+  "privacySheetTitle": "SubWise Local Privacy",
+  "privacySheetSubtitle": "Built local-first so your financial records always belong to you.",
+  "privacyItem1Title": "100% Local SQLite Storage",
+  "privacyItem1Desc": "All subscriptions, categories, and notes live directly in a private database on your device.",
+  "privacyItem2Title": "No Account & Zero Tracking",
+  "privacyItem2Desc": "SubWise collects no analytics, no personal data, and never syncs your records to external servers.",
+  "privacyItem3Title": "Anonymous Exchange Rates",
+  "privacyItem3Desc": "Internet access is only used to fetch public ECB reference rates via Frankfurter API v2 without identifiers.",
+  "privacyItem4Title": "Private Category Icons",
+  "privacyItem4Desc": "Custom icons use the system photo picker with no storage permission and stay private on your device.",
+  "gotIt": "Got It",
+
+  "rationaleTitle": "Never Miss a Renewal",
+  "rationaleBody": "Turn on local reminders so you always have time to review or cancel before auto-renewal kicks in.",
+  "rationaleFeature1Title": "Timely 09:00 Local Alerts",
+  "rationaleFeature1Desc": "Delivered in your local time zone a few days before each due date.",
+  "rationaleFeature2Title": "100% On-Device Privacy",
+  "rationaleFeature2Desc": "All reminders are scheduled locally — no cloud account or tracking servers.",
+  "rationaleFeature3Title": "Always in Your Control",
+  "rationaleFeature3Desc": "Customize lead times per subscription or turn reminders off anytime in Settings.",
+  "rationaleAllow": "Allow Reminders",
+  "rationaleLater": "Maybe Later",
+
+  "currencyNameIDR": "Indonesian Rupiah",
+  "currencyNameUSD": "US Dollar",
+  "currencyNameEUR": "Euro",
+  "currencyNameSGD": "Singapore Dollar",
+  "currencyNameGBP": "British Pound",
+  "currencyNameJPY": "Japanese Yen",
+  "currencyNameAUD": "Australian Dollar",
+  "currencyNameMYR": "Malaysian Ringgit",
+
+  "notifChannelName": "Bill Reminders",
+  "notifChannelDesc": "Automatic reminders before subscription renewal dates",
+  "notifBillTitle": "{name} is renewing soon",
+  "@notifBillTitle": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "notifBillBodyToday": "Your {amount} renewal is due today.",
+  "@notifBillBodyToday": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "notifBillBodyInDays": "Your {amount} renewal is coming up in {days, plural, =1{1 day} other{{days} days}}.",
+  "@notifBillBodyInDays": {
+    "placeholders": {
+      "amount": { "type": "String" },
+      "days": { "type": "int" }
+    }
+  }
+}

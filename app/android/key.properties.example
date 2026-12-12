@@ -1,0 +1,6 @@
+# Copy this file to `app/android/key.properties` on your local machine
+# (NEVER commit `key.properties` or any `.jks` / `.keystore` file to Git).
+storePassword=CHANGE_ME_KEYSTORE_PASSWORD
+keyPassword=CHANGE_ME_KEY_PASSWORD
+keyAlias=subwise-upload
+storeFile=/path/to/subwise-upload-keystore.jks
